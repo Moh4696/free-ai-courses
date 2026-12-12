@@ -89,6 +89,7 @@ Zero-code starting points. If you don't know where to begin, begin here.
 | [Introduction to AI for Work](https://www.datacamp.com/courses/introduction-to-ai-for-work) | DataCamp | What AI is, how it works, how to use it; hands-on, no code | Free first chapter | Beginner |
 | [AI for Everyone](https://www.coursera.org/learn/ai-for-everyone) | DeepLearning.AI (Andrew Ng) | Non-technical AI primer | Free to audit | Beginner |
 | [SkillsBuild](https://skillsbuild.org) | IBM | Free materials on data science, automation, AI, cybersecurity, quantum | Free / digital badges | Beginner |
+| [Turn rough notes into a trustworthy action list](https://ai-mooc.com/en/courses/free/ai-basics/) | AI MOOC | Write a task brief, flag unknowns and check an AI-generated action list against meeting notes | Free / none | Beginner |
 
 ## 6. Practice / aggregators
 
